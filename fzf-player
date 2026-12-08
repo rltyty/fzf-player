@@ -50,7 +50,7 @@ CURSOR_UP_ERASE_LINE="\\e[2A\\e[2K"
 # fd -t file | awk -F "/" '{n=split($NF, a, "."); print a[n]}' | sort | uniq
 # And, "-L" for descending into symlinked directories
 export FZF_DEFAULT_COMMAND="fd -L -t file -e wav -e ape -e flac -e m4a \
--e mp3 -e ogg"
+-e mp3 -e ogg -e opus"
 
 debug=0
 music_lib="$HOME/Music"
